@@ -12,7 +12,7 @@ mapboxgl.accessToken =
 // Initialize the map
 const map = new mapboxgl.Map({
   container: 'map',
-  style: 'mapbox://styles/mapbox/streets-v12',
+  style: 'mapbox://styles/mpaoletta/cmp7lqrwu006w01sh5wn74i4d',
   center: [-71.09415, 42.36027],
   zoom: 12,
   minZoom: 5,
